@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-cream text-gray-800 font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-3xl font-medium 
+           hover:bg-opacity-90 transition-all duration-300 shadow-lg;
+  }
+  
+  .btn-glovo {
+    @apply bg-glovo text-gray-900 px-6 py-3 rounded-3xl font-semibold 
+           hover:bg-opacity-90 transition-all duration-300 shadow-lg;
+  }
+  
+  .section-title {
+    @apply font-serif text-4xl md:text-5xl text-primary mb-4;
+  }
+  
+  .card-boutique {
+    @apply bg-white rounded-3xl shadow-xl p-6 border-2 border-accent border-opacity-20;
+  }
+}
+
+/* Floral pattern background */
+.floral-bg {
+  background-color: #fdfaf6;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(0, 107, 99, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5c-2 8-8 14-16 16 8 2 14 8 16 16 2-8 8-14 16-16-8-2-14-8-16-16z' fill='%23006b63' fill-opacity='0.02'/%3E%3C/svg%3E");
+}
+
+/* Smooth animations */
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

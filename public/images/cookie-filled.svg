@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="cookieGrad2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4a056"/>
+      <stop offset="70%" stop-color="#b8863e"/>
+      <stop offset="100%" stop-color="#8b5a2b"/>
+    </radialGradient>
+    <radialGradient id="chocoFill" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4a2511"/>
+      <stop offset="50%" stop-color="#2d1810"/>
+      <stop offset="100%" stop-color="#1a0d08"/>
+    </radialGradient>
+    <filter id="shadow2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="5" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Bottom cookie -->
+  <ellipse cx="200" cy="210" rx="150" ry="145" fill="url(#cookieGrad2)" filter="url(#shadow2)"/>
+  
+  <!-- Chocolate filling -->
+  <ellipse cx="200" cy="210" rx="120" ry="115" fill="url(#chocoFill)"/>
+  
+  <!-- Top cookie -->
+  <ellipse cx="200" cy="190" rx="150" ry="145" fill="url(#cookieGrad2)" filter="url(#shadow2)"/>
+  
+  <!-- Texture dots bottom -->
+  <circle cx="120" cy="250" r="3" fill="#a07030" opacity="0.5"/>
+  <circle cx="280" cy="240" r="2" fill="#a07030" opacity="0.4"/>
+  <circle cx="150" cy="280" r="2.5" fill="#a07030" opacity="0.6"/>
+  <circle cx="270" cy="280" r="2" fill="#a07030" opacity="0.5"/>
+  
+  <!-- Texture dots top -->
+  <circle cx="130" cy="160" r="3" fill="#a07030" opacity="0.6"/>
+  <circle cx="180" cy="130" r="2" fill="#a07030" opacity="0.5"/>
+  <circle cx="250" cy="150" r="2.5" fill="#a07030" opacity="0.4"/>
+  <circle cx="290" cy="190" r="2" fill="#a07030" opacity="0.5"/>
+  <circle cx="280" cy="230" r="3" fill="#a07030" opacity="0.6"/>
+  <circle cx="240" cy="270" r="2" fill="#a07030" opacity="0.5"/>
+  <circle cx="160" cy="280" r="2.5" fill="#a07030" opacity="0.4"/>
+  <circle cx="100" cy="210" r="2" fill="#a07030" opacity="0.5"/>
+  <circle cx="110" cy="170" r="2" fill="#a07030" opacity="0.6"/>
+  
+  <!-- Drip effect -->
+  <path d="M140 195 Q150 210 145 220 Q140 210 150 195" fill="#3d1d0d"/>
+  <path d="M260 195 Q270 215 265 225 Q260 215 270 195" fill="#3d1d0d"/>
+  <path d="M200 195 Q205 220 200 230 Q195 220 205 195" fill="#3d1d0d"/>
+  
+  <!-- Highlight -->
+  <ellipse cx="160" cy="170" rx="40" ry="25" fill="white" opacity="0.1"/>
+</svg>
