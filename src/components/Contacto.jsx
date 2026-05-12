@@ -8,10 +8,10 @@ import { Send, Mail, User, MessageCircle } from 'lucide-react'
 // Para activar el formulario:
 // 1. Regístrate gratis en https://formspree.io
 // 2. Crea un nuevo formulario y usa el endpoint que te den
-// 3. Reemplaza la URL abaixo por la de tu formulario
+// 3. Configura la variable de entorno VITE_FORMSPREE_URL en Vercel
 //
 // Ejemplo: "https://formspree.io/f/xxxxxxxx"
-const FORMSPREE_URL = "https://formspree.io/f/xaqagkne"
+const FORMSPREE_URL = import.meta.env.VITE_FORMSPREE_URL || "https://formspree.io/f/xaqagkne"
 // =====================================================
 
 export default function Contacto() {
