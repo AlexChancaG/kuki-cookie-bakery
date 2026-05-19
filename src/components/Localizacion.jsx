@@ -96,7 +96,7 @@ export default function Localizacion() {
             </div>
             <div className="mt-4 flex flex-col sm:flex-row gap-3">
               <a
-                href="https://maps.google.com/?q=Colón+de+Larreátegui+34+Bilbao"
+                href="https://www.google.com/maps/place/Kuki+Cookie+Bakery+(100%25+GLUTEN+FREE)/@43.2640556,-2.937134,378m/data=!3m1!1e3!4m15!1m8!3m7!1s0xd4e4fd9c0ee688b:0x79af86d2c1ed9df4!2sC%2F+Colón+de+Larreátegui+K.,+34,+Abando,+48009+Bilbao,+Vizcaya!3b1!8m2!3d43.26403!4d-2.9340431!16s%2Fg%2F11bw448t4r!3m5!1s0xd4e4f59e2edd28d:0xd9aa0ec385ef304b!8m2!3d43.26403!4d-2.9340431!16s%2Fg%2F11lf3b9v61?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary flex-1 text-center"

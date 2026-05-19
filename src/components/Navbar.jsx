@@ -20,10 +20,11 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex-shrink-0">
             <a href="#" className="flex items-center gap-2 group">
-              <img 
-                src="/images/logo.png" 
-                alt="Kuki Cookie" 
-                className="h-7 md:h-10 w-auto transition-transform duration-300 group-hover:scale-105"
+              <img
+                src="/images/logo.png"
+                alt="Kuki Cookie"
+                className="h-12 md:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105 mix-blend-multiply"
+                style={{ backgroundColor: 'transparent' }}
               />
             </a>
           </div>
